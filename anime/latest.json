@@ -1,0 +1,23 @@
+{
+  "version": "0.2.9",
+  "notes": "Mise à jour automatique : l’application la propose au prochain lancement.",
+  "pub_date": "2026-12-23T09:08:46.372Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGZuWktwMjFRaU1GQ1BOK09ZNWZVUWd1ckhIUDZUUm1KYy9RdlV5aDBKL2svRVBZbFBDc2FJcTVwaG1MTmM4U0w5TEQ0dUxUWGREN2taazlLK1E0a2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2ODMyCWZpbGU6S2Fpd2EgQW5pbWVfMC4yLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45ClJ4ZUVRM2RBMkd5WVZPbmtoM0F0dUVrUnNFMnh3UENkRXErNE4yUDN6OVRmamhsNEx2RmkzN2J6SjVUZXRXb2JQRkJ3V1FYZjdnaE15dkVUZXh1MEJRPT0K",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/anime-v0.2.9/Kaiwa.Anime_0.2.9_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGZuWktwMjFRaU1GQ1BOK09ZNWZVUWd1ckhIUDZUUm1KYy9RdlV5aDBKL2svRVBZbFBDc2FJcTVwaG1MTmM4U0w5TEQ0dUxUWGREN2taazlLK1E0a2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2ODMyCWZpbGU6S2Fpd2EgQW5pbWVfMC4yLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45ClJ4ZUVRM2RBMkd5WVZPbmtoM0F0dUVrUnNFMnh3UENkRXErNE4yUDN6OVRmamhsNEx2RmkzN2J6SjVUZXRXb2JQRkJ3V1FYZjdnaE15dkVUZXh1MEJRPT0K",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/anime-v0.2.9/Kaiwa.Anime_0.2.9_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGVaRTF2QzdEVlVURXNUQUFCWXV4cjVwMWNEQXc3TkxqM0dWWEg2VU9Oa3BRbDJweHpabG8wdnp2bkE0c2ZncVJyenI5dlF1V1hXNVhMUFZVWU1HSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2OTEyCWZpbGU6S2Fpd2EgQW5pbWUuYXBwLnRhci5negl2ZXJzaW9uOjAuMi45Cm1JcjFTakY1dWJUQUNYYU93MjFrVHhDd1U2bGtzdzFHU3lweDRvRW1KMkI4VzhvZG52c05WNmVveUlvTDZQVnlIWmFaR0NFMkkwS3FvZzlXUnFPd0N3PT0K",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/anime-v0.2.9/Kaiwa.Anime_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGVaRTF2QzdEVlVURXNUQUFCWXV4cjVwMWNEQXc3TkxqM0dWWEg2VU9Oa3BRbDJweHpabG8wdnp2bkE0c2ZncVJyenI5dlF1V1hXNVhMUFZVWU1HSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2OTEyCWZpbGU6S2Fpd2EgQW5pbWUuYXBwLnRhci5negl2ZXJzaW9uOjAuMi45Cm1JcjFTakY1dWJUQUNYYU93MjFrVHhDd1U2bGtzdzFHU3lweDRvRW1KMkI4VzhvZG52c05WNmVveUlvTDZQVnlIWmFaR0NFMkkwS3FvZzlXUnFPd0N3PT0K",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/anime-v0.2.9/Kaiwa.Anime_aarch64.app.tar.gz"
+    }
+  }
+}
