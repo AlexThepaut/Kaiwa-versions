@@ -5,7 +5,7 @@ Les versions à télécharger de Kaiwa Anime, de Kaiwa Scan et de l'extension Ch
 | | Pour | Télécharger |
 |---|---|---|
 | **Kaiwa Anime** | Windows, Mac Apple Silicon | [versions](https://github.com/AlexThepaut/Kaiwa-versions/releases?q=%22Kaiwa+Anime%22) |
-| **Kaiwa Scan** | Mac Apple Silicon | [versions](https://github.com/AlexThepaut/Kaiwa-versions/releases?q=%22Kaiwa+Scan%22) |
+| **Kaiwa Scan** | Windows, Mac Apple Silicon | [versions](https://github.com/AlexThepaut/Kaiwa-versions/releases?q=%22Kaiwa+Scan%22) |
 | **Extension Chrome** | Chrome, avec Kaiwa Anime ouvert | [versions](https://github.com/AlexThepaut/Kaiwa-versions/releases?q=%22Extension+Chrome%22) |
 
 ## Installer
@@ -14,4 +14,4 @@ Les versions à télécharger de Kaiwa Anime, de Kaiwa Scan et de l'extension Ch
 - **Mac** : ouvrir le fichier `.dmg` et glisser l'application dans Applications. Au premier refus : Réglages Système → Confidentialité et sécurité → « Ouvrir quand même ».
 - **Extension** : décompresser le `.zip`, puis dans `chrome://extensions` activer le mode développeur et « Charger l'extension non empaquetée ».
 
-Kaiwa Anime se met à jour seul : `anime/latest.json` lui indique la dernière version. Kaiwa Scan et l'extension se mettent à jour à la main.
+Kaiwa Anime et Kaiwa Scan (depuis la 0.1.3) proposent seuls leurs mises à jour : `anime/latest.json` et `scan/latest.json` leur indiquent la dernière version. L'extension se met à jour à la main.
