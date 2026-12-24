@@ -1,23 +1,23 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "notes": "Mise à jour automatique : l’application la propose au prochain lancement.",
-  "pub_date": "2026-12-24T14:21:01.469Z",
+  "pub_date": "2026-12-24T15:13:29.911Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNFpBcWtoajExWHp5SFZDYzMrVXdsQWNjaUtSWWdtQWRIakgrZkN0VXJpcFpITlZpNGl3QWsyOUFnU2RyVUNrSzNrR3BWT0RyQUNvRzAwQWFXSzV6bHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwODYwCWZpbGU6S2Fpd2EgU2Nhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjcKNnA5TUlwUlJDaTJqeXhPU2lPSUI3N2I3WjJpdUNNUXVObm1XbHdGbVEwdGlyTlVobktZZlF3eFFHY0RKWGIxVndsTVUzN01sRTBCSDkwTk1nM2VwQ0E9PQo=",
-      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.7/Kaiwa.Scan_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGJGeGI2UVZ2cUIxU2FUQ2MzbkpBc0k1bENGSjc5Nmc5d2o0VmZLTldMSXpuMlYzM01VUTgvMWZzNWN2L0lVVUVvV3hnQkFmTE5zVDNDUVNnM2NWeEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzOTkwCWZpbGU6S2Fpd2EgU2Nhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjgKSzFKejM5aVIwMTVsWUgxWUVXV3RmZ09jbnM5LytraENVWmZydy9IVFRQUUxMejJpTEtGRFJwOEZUZ3Fva21JaGtaaHdYbitmODdLdjQ1MGx4cVpVQUE9PQo=",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.8/Kaiwa.Scan_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNFpBcWtoajExWHp5SFZDYzMrVXdsQWNjaUtSWWdtQWRIakgrZkN0VXJpcFpITlZpNGl3QWsyOUFnU2RyVUNrSzNrR3BWT0RyQUNvRzAwQWFXSzV6bHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwODYwCWZpbGU6S2Fpd2EgU2Nhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjcKNnA5TUlwUlJDaTJqeXhPU2lPSUI3N2I3WjJpdUNNUXVObm1XbHdGbVEwdGlyTlVobktZZlF3eFFHY0RKWGIxVndsTVUzN01sRTBCSDkwTk1nM2VwQ0E9PQo=",
-      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.7/Kaiwa.Scan_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGJGeGI2UVZ2cUIxU2FUQ2MzbkpBc0k1bENGSjc5Nmc5d2o0VmZLTldMSXpuMlYzM01VUTgvMWZzNWN2L0lVVUVvV3hnQkFmTE5zVDNDUVNnM2NWeEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzOTkwCWZpbGU6S2Fpd2EgU2Nhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjgKSzFKejM5aVIwMTVsWUgxWUVXV3RmZ09jbnM5LytraENVWmZydy9IVFRQUUxMejJpTEtGRFJwOEZUZ3Fva21JaGtaaHdYbitmODdLdjQ1MGx4cVpVQUE9PQo=",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.8/Kaiwa.Scan_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGRxVDBIcE5wQ3dqVkx1amhNaExzZ2U1eVN3VGR0VFMwQUNHbmRXZDhqM29RQUlYMkxsdnhPdzZkdnVkV3JzYk1iZCtPQkVFV1FvYUc1dmdnQUg4QWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIyMDU2CWZpbGU6S2Fpd2EgU2Nhbl8wLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjcKY01OeFJCYXpGc0hVa2FVSEg3N2dCWFJlNjFwWUhOcnR3YUg3TDJGZmFETzM3d0lzQWxWWG5qTFVlNEVnN1l2WHZUbTdpMnVaV2FESU9SNUxrMEhXQ2c9PQo=",
-      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.7/Kaiwa.Scan_0.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNFozSm56eHNwSGtKR1ltZjJIWENNVkxnajdvNUNQYkJKc3JGVWhQU3JWaERWWW5mQjFrVTkvZDVXVnVUa2Iwa3E1d2t6SzhRekhkQ0N0TzZCZVFUUlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI1MjA0CWZpbGU6S2Fpd2EgU2Nhbl8wLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgKbFlvSGhBQ09OK0pjS2VRUlNtWGZiZ2twQ0owQUFQQnhWbUpQY1B2Y1ZzdHZyVDBEY2dSYmsvaHJTRjRvRFJVbVR2NFhRQUhucEZLeVY4ZU81SitSQUE9PQo=",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.8/Kaiwa.Scan_0.1.8_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNGRxVDBIcE5wQ3dqVkx1amhNaExzZ2U1eVN3VGR0VFMwQUNHbmRXZDhqM29RQUlYMkxsdnhPdzZkdnVkV3JzYk1iZCtPQkVFV1FvYUc1dmdnQUg4QWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIyMDU2CWZpbGU6S2Fpd2EgU2Nhbl8wLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjcKY01OeFJCYXpGc0hVa2FVSEg3N2dCWFJlNjFwWUhOcnR3YUg3TDJGZmFETzM3d0lzQWxWWG5qTFVlNEVnN1l2WHZUbTdpMnVaV2FESU9SNUxrMEhXQ2c9PQo=",
-      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.7/Kaiwa.Scan_0.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdVVXRWhVSktUNFozSm56eHNwSGtKR1ltZjJIWENNVkxnajdvNUNQYkJKc3JGVWhQU3JWaERWWW5mQjFrVTkvZDVXVnVUa2Iwa3E1d2t6SzhRekhkQ0N0TzZCZVFUUlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI1MjA0CWZpbGU6S2Fpd2EgU2Nhbl8wLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgKbFlvSGhBQ09OK0pjS2VRUlNtWGZiZ2twQ0owQUFQQnhWbUpQY1B2Y1ZzdHZyVDBEY2dSYmsvaHJTRjRvRFJVbVR2NFhRQUhucEZLeVY4ZU81SitSQUE9PQo=",
+      "url": "https://github.com/AlexThepaut/Kaiwa-versions/releases/download/scan-v0.1.8/Kaiwa.Scan_0.1.8_x64-setup.exe"
     }
   }
 }
